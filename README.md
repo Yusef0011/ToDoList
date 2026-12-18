@@ -1,7 +1,7 @@
 # Gangsta To-Do
 
 <p align="center">
-  <img src="assets/icon.png" width="120" alt="Gangsta To-Do Icon">
+  <img src="icon.ico" width="120" alt="Gangsta To-Do Icon">
 </p>
 
 <h1 align="center">Gangsta To-Do</h1>
